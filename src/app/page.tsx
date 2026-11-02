@@ -1,151 +1,126 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, FileCheck2, Mail, Workflow } from "lucide-react";
 import { profile } from "@/lib/content";
-import { primary, ui } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
-import { Briefcase, Handshake, Award } from "lucide-react";
 
 export const metadata: Metadata = buildPageMetadata(
   "Home",
-  "Professional portfolio of Sukanya Kijjapalo with certifications, field activities, and project results.",
+  "Sukanya Kijjapalo (Fern) — CRM coordination, certification operations, and customer support.",
   "/",
 );
 
+const strengths = [
+  {
+    number: "01",
+    title: "Customer coordination",
+    detail: "Clear follow-up across customers, internal teams, and auditors.",
+    icon: BriefcaseBusiness,
+  },
+  {
+    number: "02",
+    title: "Certification workflows",
+    detail: "Document tracking and annual audit and renewal coordination.",
+    icon: FileCheck2,
+  },
+  {
+    number: "03",
+    title: "CRM operations",
+    detail: "Organised status, next steps, and timelines in CRM workflows.",
+    icon: Workflow,
+  },
+];
+
 export default function HomePage() {
   return (
-    <div className="space-y-16 pb-10">
-      {/* Hero Section */}
-      <section className="reveal premium-card grid overflow-hidden lg:grid-cols-5 relative shadow-2xl border-emerald-900/10">
-        <div className="absolute inset-0 bg-gradient-to-br from-white/80 via-white/40 to-emerald-50/10 z-0"></div>
-        <div className="p-8 lg:col-span-3 lg:p-12 z-10 flex flex-col justify-center">
-          <div className="inline-flex items-center gap-2 mb-6">
-            <span className="h-px w-8 bg-emerald-600"></span>
-            <p className="eyebrow text-emerald-800 tracking-widest">Executive Portfolio</p>
-          </div>
-
-          <h1 className="heading-luxe mt-2 text-5xl leading-tight tracking-tight text-emerald-950 sm:text-6xl md:text-[4.5rem] drop-shadow-sm">
-            {profile.fullName} <span className="text-emerald-700/80 font-light text-4xl sm:text-5xl">({profile.nickname})</span>
+    <div className="home-page space-y-20 pb-10 sm:space-y-28">
+      <section className="home-hero reveal relative grid min-h-[620px] overflow-hidden rounded-[2rem] bg-[var(--ink)] lg:grid-cols-[1.08fr_.92fr]">
+        <div className="hero-copy relative z-10 flex flex-col justify-center px-7 py-12 sm:px-12 lg:px-16 lg:py-16">
+          <p className="section-kicker"><span /> CRM · CLIENT COORDINATION · OPERATIONS</p>
+          <h1 className="mt-7 max-w-3xl text-5xl font-semibold leading-[1.06] tracking-[-.055em] text-white sm:text-6xl lg:text-[4.65rem]">
+            Making complex work feel <em className="font-normal text-[var(--sage)]">well organised.</em>
           </h1>
-
-          <p className="mt-4 text-xl font-medium text-emerald-800 border-l-4 border-[#c8a96f] pl-4 py-1">{ui.role.en}</p>
-
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-emerald-900/80">{ui.home.intro.en}</p>
-
-          <div className="mt-10 flex flex-wrap gap-4 items-center">
-            <Link href="/about" className="btn-primary flex items-center justify-center rounded-full bg-[#c8a96f] px-8 py-3.5 text-sm font-bold tracking-wide text-emerald-950 shadow-lg shadow-[#c8a96f]/20 hover:bg-[#b89555] hover:shadow-[#c8a96f]/40 transition-all">
-              {ui.home.ctaExperience}
+          <p className="mt-7 max-w-xl text-base leading-8 text-white/72 sm:text-lg">
+            I’m {profile.fullName} ({profile.nickname}), a customer relationship and certification operations professional at SGS Thailand. I keep requests, documents, and timelines moving with care and clarity.
+          </p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            <Link href="/portfolio" className="home-button home-button-primary">
+              Explore selected work <ArrowRight aria-hidden="true" size={17} />
             </Link>
-            <Link href="/portfolio" className="group flex items-center justify-center gap-2 rounded-full border border-emerald-200/50 bg-emerald-50/50 px-6 py-3.5 text-sm font-bold tracking-wide text-emerald-900 hover:bg-emerald-100/50 hover:text-emerald-950 transition-colors">
-              {ui.home.ctaPortfolio}
-              <span className="group-hover:translate-x-1 transition-transform">→</span>
+            <Link href="/resume" className="home-button home-button-quiet">
+              View résumé <ArrowUpRight aria-hidden="true" size={16} />
             </Link>
           </div>
+          <a href="#work" className="mt-14 inline-flex w-fit items-center gap-2 text-xs font-semibold uppercase tracking-[.18em] text-white/55 transition-colors hover:text-white">
+            A little more about my work <ArrowDown aria-hidden="true" size={14} />
+          </a>
         </div>
 
-        <div className="relative h-96 lg:col-span-2 lg:h-full min-h-[500px] z-10 group">
+        <div className="hero-portrait relative min-h-[410px] lg:min-h-full">
           <Image
             src="/images/people/formal/fern-boardroom-professional.jpg"
-            alt="Fern in professional boardroom meeting"
+            alt="Sukanya Kijjapalo at work"
             fill
-            sizes="(min-width: 1024px) 40vw, 100vw"
-            className="media-lift object-cover object-[center_30%]"
+            sizes="(min-width: 1024px) 44vw, 100vw"
+            className="object-cover object-[center_32%]"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/80 via-transparent to-transparent opacity-60"></div>
-
-          {/* Floating Badges */}
-          <div className="kpi-chip float-soft absolute right-6 top-10 rounded-2xl px-4 py-3 text-sm font-bold text-emerald-950 backdrop-blur-md flex items-center gap-3">
-            <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
-            Certified Pro
-          </div>
-
-          <div className="kpi-chip float-soft absolute left-6 bottom-12 rounded-2xl px-5 py-3 text-sm font-bold text-emerald-950 backdrop-blur-md shadow-2xl" style={{ animationDelay: '2s' }}>
-            <span className="block text-2xl mb-1 text-emerald-700">Top CRM</span>
-            <span className="text-xs uppercase tracking-wider text-emerald-600/80">SGS Recognition</span>
+          <div className="absolute inset-0 bg-gradient-to-t from-[var(--ink)]/75 via-[var(--ink)]/5 to-[var(--ink)]/10 lg:bg-gradient-to-r lg:from-[var(--ink)]/55 lg:via-transparent lg:to-transparent" />
+          <div className="portrait-note absolute bottom-6 left-6 right-6 rounded-2xl border border-white/20 bg-[var(--ink)]/45 p-4 text-white backdrop-blur-md sm:bottom-9 sm:left-9 sm:right-auto sm:min-w-64">
+            <span className="block text-[.68rem] font-semibold uppercase tracking-[.2em] text-[var(--sage)]">Currently</span>
+            <span className="mt-1 block text-sm font-medium">SGS Thailand · Since 2021</span>
           </div>
         </div>
       </section>
 
-      {/* KPI Highlights */}
-      <section className="grid gap-6 sm:grid-cols-3">
-        {[
-          { title: "Experience", desc: ui.home.yearsExp.en, icon: Briefcase, metric: "4+" },
-          { title: "Client Service", desc: "Annual audit and certification renewal coordination", icon: Handshake, metric: "ISO" },
-          { title: "Recognition", desc: "Top CRM and CRM Auto-Alert project recognition", icon: Award, metric: "CRM" }
-        ].map((item, i) => {
-          const Icon = item.icon;
-          return (
-            <article key={i} className="reveal premium-card p-8 group hover:bg-emerald-50/50 transition-colors border-emerald-950/5 hover:border-emerald-200/60">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-900 to-emerald-950 flex items-center justify-center mb-6 shadow-inner ring-1 ring-white/10 group-hover:-translate-y-1 transition-transform duration-700">
-                <Icon className="h-5 w-5 text-[#dfca9f]" />
+      <section id="work" className="scroll-mt-28">
+        <div className="section-intro reveal">
+          <p className="section-kicker section-kicker-dark"><span /> HOW I HELP</p>
+          <h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-[-.04em] text-[var(--ink)] sm:text-4xl">The details behind a dependable customer experience.</h2>
+          <p className="mt-4 max-w-2xl leading-7 text-[var(--muted-ink)]">My work brings people, information, and deadlines together—so customers know what happens next.</p>
+        </div>
+        <div className="mt-9 grid gap-4 md:grid-cols-3">
+          {strengths.map(({ number, title, detail, icon: Icon }) => (
+            <article key={number} className="strength-card reveal">
+              <div className="flex items-center justify-between">
+                <span className="strength-number">{number}</span>
+                <Icon aria-hidden="true" className="text-[var(--forest)]" size={21} strokeWidth={1.6} />
               </div>
-              <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-3xl font-extrabold text-emerald-950 tracking-tight">{item.metric}</span>
-                <h2 className="text-xs font-bold tracking-widest text-[#b89555] uppercase">{item.title}</h2>
-              </div>
-              <p className="mt-2 text-sm leading-relaxed text-emerald-900/80 font-medium">{item.desc}</p>
+              <h3 className="mt-10 text-xl font-semibold tracking-[-.025em] text-[var(--ink)]">{title}</h3>
+              <p className="mt-3 text-sm leading-6 text-[var(--muted-ink)]">{detail}</p>
             </article>
-          );
-        })}
+          ))}
+        </div>
       </section>
 
-
-      {/* Image Gallery */}
-      <section className="grid gap-6 lg:grid-cols-3">
-        <article className="reveal premium-card overflow-hidden lg:col-span-2 relative group h-80">
-          <Image
-            src="/images/achievements/sgs-team-recognition-stage.jpg"
-            alt="Fern with team during standards recognition event"
-            fill
-            sizes="(min-width: 1024px) 66vw, 100vw"
-            className="media-lift object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-900/20 to-transparent"></div>
-          <div className="absolute bottom-6 left-6 right-6 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
-            <h3 className="text-white font-bold text-xl mb-1">Team Recognition</h3>
-            <p className="text-emerald-100/80 text-sm">Standards Excellence Award Ceremony</p>
-          </div>
+      <section className="reveal proof-band grid gap-8 rounded-[1.75rem] p-7 sm:p-10 lg:grid-cols-2">
+        <article>
+          <p className="section-kicker"><span /> INDIVIDUAL RECOGNITION</p>
+          <h2 className="mt-4 text-2xl font-semibold tracking-[-.035em] text-white sm:text-3xl">Top CRM Executive · 2025</h2>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-white/70">SGS performance summary recognising Fern’s Top CRM Executive result for 2025.</p>
+          <Link href="/portfolio#top-crm" className="home-button home-button-outline mt-5 w-fit">
+            View recognition <ArrowUpRight aria-hidden="true" size={16} />
+          </Link>
         </article>
-        <article className="reveal premium-card overflow-hidden relative group h-80">
-          <Image
-            src="/images/people/casual/fern-city-night-casual.jpg"
-            alt="Fern portrait at city night"
-            fill
-            sizes="(min-width: 1024px) 33vw, 100vw"
-            className="media-lift object-cover"
-          />
-          <div className="absolute inset-0 bg-emerald-950/20 group-hover:bg-transparent transition-colors duration-500"></div>
+        <article className="border-t border-white/15 pt-7 lg:border-l lg:border-t-0 lg:pl-9 lg:pt-0">
+          <p className="section-kicker"><span /> RECOGNISED TEAM CONTRIBUTION</p>
+          <h2 className="mt-4 text-2xl font-semibold tracking-[-.035em] text-white sm:text-3xl">CRM Auto Alert · 2023</h2>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-white/70">Certificate of Recognition for Productivity Improvement Projects. Fern is named as one of the team members.</p>
+          <Link href="/portfolio#crm-auto-alert" className="home-button home-button-outline mt-5 w-fit">
+            See the certificate <ArrowUpRight aria-hidden="true" size={16} />
+          </Link>
         </article>
       </section>
 
-      {/* Professional Summary */}
-      <section className="grid gap-6 lg:grid-cols-5">
-        <article className="reveal premium-card p-10 lg:col-span-3 flex flex-col justify-center bg-white/40">
-          <div className="inline-flex items-center gap-2 mb-4">
-            <span className="text-[#c8a96f]">✦</span>
-            <span className="text-xs font-bold tracking-widest uppercase text-emerald-800/60">Overview</span>
-          </div>
-          <h2 className="heading-luxe text-4xl text-emerald-950 mb-6">Professional Summary</h2>
-          <p className="text-base leading-relaxed text-emerald-900/85 md:text-lg">{primary(profile.summary)}</p>
-          <div className="mt-8 pt-6 border-t border-emerald-900/10">
-            <Link href="/about" className="group inline-flex min-h-[44px] items-center gap-2 px-1 font-semibold text-emerald-700 hover:text-emerald-900">
-              Read Full Bio
-              <span className="group-hover:translate-x-1 transition-transform">→</span>
-            </Link>
-          </div>
-        </article>
-        <article className="reveal premium-card overflow-hidden lg:col-span-2 relative group min-h-[350px]">
-          <Image
-            src="/images/certificates/sgs-certificate-crm-auto-alert-2023.jpg"
-            alt="CRM Auto Alert recognition certificate"
-            fill
-            sizes="(min-width: 1024px) 40vw, 100vw"
-            className="media-lift object-cover lg:object-cover sm:object-contain bg-emerald-50/50 p-6"
-            priority
-          />
-          <div className="absolute inset-0 ring-1 ring-inset ring-black/5 pointer-events-none rounded-2xl"></div>
-        </article>
+      <section className="reveal flex flex-col gap-6 border-t border-[var(--line)] pt-9 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p className="section-kicker section-kicker-dark"><span /> LET’S CONNECT</p>
+          <h2 className="mt-4 text-3xl font-semibold tracking-[-.04em] text-[var(--ink)]">Good work starts with a clear conversation.</h2>
+        </div>
+        <Link href="/contact" className="home-button home-button-dark w-fit">
+          <Mail aria-hidden="true" size={16} /> Get in touch <ArrowRight aria-hidden="true" size={16} />
+        </Link>
       </section>
     </div>
   );

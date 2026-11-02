@@ -1,34 +1,17 @@
 [
   {
-    "id": "top-crm-executive",
-    "title": {
-      "th": "Top CRM Executive Recognition",
-      "en": "Top CRM Executive Recognition"
-    },
-    "description": {
-      "th": "รางวัล Top CRM จาก SGS Thailand",
-      "en": "Top CRM recognition from SGS Thailand."
-    },
-    "issuer": "SGS Thailand Ltd.",
-    "category": "recognition",
-    "previewImage": "/images/achievements/sgs-top-crm-executive-2025.jpg",
-    "featured": true,
-    "placeholder": false
-  },
-  {
-    "id": "crm-auto-alert-certificate-2023",
+    "id": "crm-auto-alert-recognition-2023",
     "title": {
       "th": "Certificate of Recognition: CRM Auto Alert",
       "en": "Certificate of Recognition: CRM Auto Alert"
     },
     "description": {
-      "th": "ใบประกาศเกียรติคุณที่เกี่ยวข้องกับโครงการ CRM Auto Alert",
-      "en": "Certificate of recognition related to the CRM Auto Alert project."
+      "th": "ใบประกาศเกียรติคุณสำหรับโครงการ Productivity Improvement Projects 2023 โดยระบุชื่อเป็นสมาชิกทีม CRM Auto Alert",
+      "en": "Certificate of recognition for the Productivity Improvement Projects 2023, naming Fern as a member of the CRM Auto Alert team."
     },
-    "issuer": "SGS (Thailand) Limited",
-    "issueDate": "2023",
-    "category": "innovation",
-    "previewImage": "/images/certificates/sgs-certificate-crm-auto-alert-2023.jpg",
+    "issuer": "SGS Thailand Ltd.",
+    "category": "team-recognition",
+    "previewImage": "/images/achievements/sgs-crm-auto-alert-recognition-2023.jpg",
     "featured": true,
     "placeholder": false
   }

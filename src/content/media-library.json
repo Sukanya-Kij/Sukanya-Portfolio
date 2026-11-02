@@ -9,7 +9,7 @@
       "style": "formal",
       "category": "people/formal",
       "recommendedSections": ["home-hero", "experience-hero", "about-profile"],
-      "sourceOriginalFile": "Sukanya-01.JPG"
+      "sourceOriginalFile": "Professional_Profile_Portrait_Sukanya_Business_Attire.jpg"
     },
     {
       "id": "person-formal-office-smile",
@@ -18,7 +18,7 @@
       "style": "formal",
       "category": "people/formal",
       "recommendedSections": ["about-profile", "contact", "bio-card"],
-      "sourceOriginalFile": "Sukanya-03.jpg"
+      "sourceOriginalFile": "Professional_Personal_Branding_Portrait_Sukanya_Confident_Style.jpg"
     },
     {
       "id": "person-formal-office-contact",
@@ -27,7 +27,7 @@
       "style": "formal",
       "category": "people/formal",
       "recommendedSections": ["contact", "sidebar-profile"],
-      "sourceOriginalFile": "Sukanya-05.jpg"
+      "sourceOriginalFile": "Corporate_observe_CRM_Officer_Sukanya_SGS_Thailand.JPG"
     },
     {
       "id": "person-casual-city-night",
@@ -36,7 +36,7 @@
       "style": "casual",
       "category": "people/casual",
       "recommendedSections": ["personal-brand", "gallery-casual", "about-extra"],
-      "sourceOriginalFile": "Sukanya-04.jpg"
+      "sourceOriginalFile": "Personal_Lifestyle_Portrait_Sukanya_Saigon_City_Hall_Night.jpg"
     },
     {
       "id": "person-casual-office-peace",
@@ -54,25 +54,25 @@
       "style": "work-event",
       "category": "achievements",
       "recommendedSections": ["home-achievements", "experience", "projects-evidence"],
-      "sourceOriginalFile": "Sukanya-02.jpg"
+      "sourceOriginalFile": "ISO_Certification_Award_Ceremony_Hospital_Food_Safety_Team_Thailand_2025.jpg"
     },
     {
-      "id": "achievement-top-crm-executive-2025",
-      "file": "/images/achievements/sgs-top-crm-executive-2025.jpg",
+      "id": "achievement-crm-auto-alert-recognition-2023",
+      "file": "/images/achievements/sgs-crm-auto-alert-recognition-2023.jpg",
       "type": "achievement",
-      "style": "award-proof",
+      "style": "team-recognition-proof",
       "category": "achievements",
       "recommendedSections": ["projects-evidence", "certificates", "results-highlight"],
-      "sourceOriginalFile": "S__32849931.jpg"
+      "sourceOriginalFile": "Certificate_of_Recognition_Productivity_Improvement_Project_2023_CRM_Auto_Alert_SGS_Thailand.jpg"
     },
     {
-      "id": "certificate-crm-auto-alert-2023",
-      "file": "/images/certificates/sgs-certificate-crm-auto-alert-2023.jpg",
-      "type": "certificate",
-      "style": "document-proof",
-      "category": "certificates",
-      "recommendedSections": ["certificates", "projects-evidence", "home-proof-card"],
-      "sourceOriginalFile": "S__32849940.jpg"
+      "id": "recognition-top-crm-executive-2025",
+      "file": "/images/achievements/sgs-top-crm-executive-2025.jpg",
+      "type": "achievement",
+      "style": "performance-summary",
+      "category": "achievements",
+      "recommendedSections": ["home-recognition", "portfolio-evidence", "experience"],
+      "sourceOriginalFile": "Top_CRM_Executive_Achievement_2024_2025_Sukanya_SGS_Thailand.jpg"
     }
   ]
 }

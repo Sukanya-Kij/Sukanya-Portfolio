@@ -2,39 +2,37 @@
   "fullName": "Sukanya Kijjapalo",
   "nickname": "Fern",
   "title": {
-    "th": "Coordination & Operations Support Professional",
-    "en": "Coordination & Operations Support Professional"
+    "th": "CRM & Certification Operations Professional",
+    "en": "CRM & Certification Operations Professional"
   },
   "summary": {
-    "th": "มีประสบการณ์มากกว่า 4 ปีในการประสานงานลูกค้า การติดตามเอกสาร และการบริหาร timeline ในระบบงานที่มีโครงสร้าง โดยเฉพาะงานออกและต่ออายุใบรับรองมาตรฐาน เช่น ISO 9001, ISO 14001, ISO 45001, FSSC 22000 และ BRCGS",
-    "en": "Coordination and operations support professional with 4+ years of experience managing customer requests, document follow-up, and timeline tracking in structured systems, especially for certification workflows such as ISO 9001, ISO 14001, ISO 45001, FSSC 22000, and BRCGS."
+    "th": "ผู้เชี่ยวชาญด้าน CRM และการประสานงานลูกค้า มีประสบการณ์ติดตามคำขอ เอกสาร และกำหนดการระหว่างลูกค้า ทีมภายใน และ Auditor ในกระบวนการออกและต่ออายุใบรับรองมาตรฐาน",
+    "en": "Customer relationship and certification operations professional experienced in tracking requests, documents, and timelines across customers, internal teams, and auditors for standards certification and renewal workflows."
   },
   "email": "meemakham@gmail.com",
   "phone": "0641425450",
   "skills": {
     "th": [
-      "Project coordination และ customer communication",
-      "Client negotiation และ retention",
-      "Task และ timeline management",
-      "Document tracking ในระบบ CRM",
-      "ISO standards knowledge (9001/14001/45001/FSSC22000/BRCGS)",
-      "Problem-solving และ analytical thinking"
+      "การประสานงานโครงการและสื่อสารกับลูกค้า",
+      "การติดตามงานและกำหนดเวลา",
+      "การติดตามเอกสารและสถานะในระบบ CRM",
+      "การประสานงานตรวจประจำปีและต่ออายุใบรับรอง",
+      "ISO standards knowledge (9001/14001/45001/FSSC22000/BRCGS)"
     ],
     "en": [
       "Project coordination and customer communication",
-      "Client negotiation and retention",
-      "Task and timeline management",
-      "CRM-based document tracking",
-      "ISO standards knowledge (9001/14001/45001/FSSC22000/BRCGS)",
-      "Problem-solving and analytical thinking"
+      "Task and timeline tracking",
+      "CRM document and status tracking",
+      "Annual audit and certification renewal coordination",
+      "ISO standards knowledge (9001/14001/45001/FSSC22000/BRCGS)"
     ]
   },
   "languages": [
     {
       "name": "English",
       "level": {
-        "th": "ระดับ Professional Working Proficiency (มีระบุระดับ Intermediate ในเรซูเม่ก่อนหน้า)",
-        "en": "Professional Working Proficiency (earlier resume version mentions intermediate)"
+      "th": "Professional Working Proficiency",
+      "en": "Professional Working Proficiency"
       }
     }
   ],

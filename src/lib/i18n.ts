@@ -12,20 +12,20 @@ export const navItems = [
 export const ui = {
   brand: "Sukanya Kijjapalo (Fern)",
   role: {
-    en: "Coordination & Operations Support Professional",
-    th: "ผู้เชี่ยวชาญด้านการประสานงานและสนับสนุนงานปฏิบัติการ",
+    en: "CRM & Certification Operations Professional",
+    th: "ผู้เชี่ยวชาญด้าน CRM และการดำเนินงานด้านใบรับรอง",
   },
   home: {
     intro: {
-      en: "Driving smooth certification operations with accuracy, clarity, and strong client coordination.",
-      th: "ขับเคลื่อนงานด้านใบรับรองให้ราบรื่นด้วยความแม่นยำ การสื่อสารที่ชัดเจน และการดูแลลูกค้าอย่างเป็นระบบ",
+      en: "Customer relationship and certification operations professional experienced in coordinating requests, documents, and timelines.",
+      th: "ผู้เชี่ยวชาญด้าน CRM และการประสานงานลูกค้า มีประสบการณ์ติดตามคำขอ เอกสาร และกำหนดการ",
     },
     ctaExperience: "Explore Experience",
     ctaPortfolio: "View Portfolio",
     highlights: "Key Highlights",
     yearsExp: {
-      en: "4+ years of coordination and CRM operations experience",
-      th: "ประสบการณ์มากกว่า 4 ปีในงานประสานงานและ CRM operations",
+      en: "Customer coordination and CRM operations experience",
+      th: "ประสบการณ์ประสานงานลูกค้าและ CRM operations",
     },
     metricRenewal: {
       en: "Annual audit and certification renewal coordination",

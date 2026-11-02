@@ -3,6 +3,11 @@
 :root {
   --background: #040d0a;
   --foreground: #f4faf6;
+  --ink: #12251f;
+  --forest: #24614c;
+  --sage: #c9dfc5;
+  --muted-ink: #52645c;
+  --line: #dce5de;
   --ring: #34d399;
   --accent-gold: #e2c88f;
   --deep-emerald: #064e3b;
@@ -150,10 +155,8 @@ select:focus-visible {
   font-family: var(--font-heading), var(--font-body-thai), serif;
   font-weight: 700;
   letter-spacing: -0.01em;
-  background: linear-gradient(120deg, #022c22 0%, #065f46 50%, #064e3b 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  background: none;
+  -webkit-text-fill-color: currentColor;
 }
 
 /* Specifically for dark backgrounds like the hero header */
@@ -320,4 +323,268 @@ select:focus-visible {
   50% {
     transform: translateY(-6px);
   }
+}
+
+.home-page,
+.portfolio-page {
+  color: var(--ink);
+}
+
+.home-hero {
+  box-shadow: 0 32px 90px rgba(10, 37, 28, .18);
+}
+
+.home-hero::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0 40% 0 0;
+  pointer-events: none;
+  opacity: .22;
+  background-image: radial-gradient(rgba(201, 223, 197, .5) .65px, transparent .65px);
+  background-size: 14px 14px;
+  mask-image: linear-gradient(90deg, #000, transparent 75%);
+}
+
+.hero-copy {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(67, 122, 91, .32), transparent 48%),
+    linear-gradient(145deg, #122b21, #102219 62%, #0a1712);
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--sage);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .17em;
+  line-height: 1.5;
+}
+
+.section-kicker > span {
+  width: 1.5rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.section-kicker-dark {
+  color: var(--forest);
+}
+
+.home-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: .75rem 1.15rem;
+  font-size: .875rem;
+  font-weight: 700;
+  transition: transform 220ms ease, background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+}
+
+.home-button:hover {
+  transform: translateY(-2px);
+}
+
+.home-button-primary {
+  background: var(--sage);
+  color: var(--ink);
+}
+
+.home-button-primary:hover {
+  background: #e1efdc;
+}
+
+.home-button-quiet {
+  border-color: rgba(255,255,255,.25);
+  color: white;
+}
+
+.home-button-quiet:hover,
+.home-button-outline:hover {
+  border-color: var(--sage);
+  background: rgba(201, 223, 197, .1);
+}
+
+.home-button-outline {
+  border-color: rgba(255,255,255,.35);
+  color: white;
+}
+
+.home-button-dark {
+  background: var(--ink);
+  color: white;
+}
+
+.home-button-dark:hover {
+  background: var(--forest);
+}
+
+.strength-card {
+  min-height: 230px;
+  border: 1px solid var(--line);
+  border-radius: 1.35rem;
+  background: rgba(255,255,255,.78);
+  padding: 1.5rem;
+  box-shadow: 0 12px 36px rgba(18,37,31,.045);
+  transition: transform 280ms var(--easing-smooth), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.strength-card:hover {
+  transform: translateY(-5px);
+  border-color: #bdd1c2;
+  box-shadow: 0 22px 44px rgba(18,37,31,.09);
+}
+
+.strength-number {
+  color: #72897c;
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .12em;
+}
+
+.proof-band {
+  border: 1px solid rgba(255,255,255,.1);
+  background:
+    radial-gradient(circle at 92% 12%, rgba(201,223,197,.17), transparent 28%),
+    linear-gradient(125deg, #17392b, #102219 70%);
+}
+
+.case-study {
+  border: 1px solid var(--line);
+  border-radius: 1.65rem;
+  background: rgba(255,255,255,.85);
+  padding: 1.35rem;
+  box-shadow: 0 18px 55px rgba(18,37,31,.055);
+}
+
+.case-index {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: -.1rem 0 1.5rem;
+  color: #708078;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.case-index span {
+  color: var(--forest);
+  font-family: var(--font-mono);
+}
+
+.case-overline {
+  color: var(--forest);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  line-height: 1.6;
+}
+
+.case-tag {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  border: 1px solid #d8e5da;
+  border-radius: 999px;
+  background: #f5f8f4;
+  padding: .35rem .7rem;
+  color: #375746;
+  font-size: .72rem;
+  font-weight: 600;
+}
+
+.workflow-panel,
+.recognition-panel {
+  border: 1px solid #d9e5dc;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, #f6f9f4, #edf3ed);
+  padding: 1.35rem;
+}
+
+.workflow-step {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: .85rem;
+  align-items: start;
+  border-left: 1px solid #c7d8cb;
+  padding: 0 0 1.1rem .75rem;
+  color: #334b3e;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.workflow-step:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.workflow-dot {
+  display: grid;
+  width: 1.65rem;
+  height: 1.65rem;
+  place-items: center;
+  margin-left: -.94rem;
+  border: 1px solid #c7d8cb;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--forest);
+  font-family: var(--font-mono);
+  font-size: .58rem;
+}
+
+.recognition-icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: none;
+  place-items: center;
+  border-radius: .85rem;
+  background: #dfeadf;
+  color: var(--forest);
+}
+
+.evidence-card {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: white;
+  box-shadow: 0 20px 60px rgba(18,37,31,.065);
+}
+
+.evidence-section {
+  border: 1px solid var(--line);
+  border-radius: 1.75rem;
+  background: rgba(255,255,255,.88);
+  padding: 1.35rem;
+}
+
+.evidence-image-wrap {
+  display: flex;
+  min-height: 240px;
+  align-items: center;
+  justify-content: center;
+  background: #f1f3ef;
+  padding: .75rem;
+}
+
+@media (min-width: 900px) {
+  .case-study { padding: 2rem; }
+  .evidence-card { grid-template-columns: 1.12fr .88fr; }
+  .evidence-image-wrap { min-height: 400px; padding: 1rem; }
+  .evidence-section { padding: 2rem; }
+}
+
+@media (max-width: 640px) {
+  .home-hero { border-radius: 1.4rem; }
+  .home-hero::before { right: 0; }
+  .home-button { min-height: 46px; padding-inline: .95rem; font-size: .82rem; }
+  .case-study { border-radius: 1.25rem; padding: 1.1rem; }
 }

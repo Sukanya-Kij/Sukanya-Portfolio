@@ -2,115 +2,75 @@
   {
     "slug": "crm-auto-alert",
     "title": {
-      "th": "CRM Auto-Alert Workflow",
-      "en": "CRM Auto-Alert Workflow"
+      "th": "CRM Auto Alert · Productivity Improvement Projects 2023",
+      "en": "CRM Auto Alert · Productivity Improvement Projects 2023"
     },
     "role": {
-      "th": "ผู้ร่วมประสานงานกระบวนการ",
-      "en": "Process Coordinator"
+      "th": "ผู้ช่วยออกแบบ workflow และสมาชิกทีมโครงการ",
+      "en": "Workflow design contributor and project team member"
     },
     "context": {
-      "th": "ในงาน CRM มีการรับอีเมลลูกค้าจำนวนมากและเกิดงานบันทึกข้อมูลซ้ำซ้อน",
-      "en": "High-volume customer email intake in CRM operations created repetitive manual logging tasks."
+      "th": "โครงการ CRM Auto Alert ได้รับการยกย่องในงาน Productivity Improvement Projects 2023 ของ SGS",
+      "en": "The CRM Auto Alert project received recognition at SGS’s Productivity Improvement Projects 2023."
     },
     "challenge": {
-      "th": "ต้องลดเวลางานซ้ำโดยไม่ลดความถูกต้องของข้อมูล และยังตอบสนองลูกค้าได้เร็วขึ้น",
-      "en": "Reduce repetitive processing time without sacrificing data accuracy, while improving response speed."
+      "th": "พัฒนา workflow สำหรับโครงการ CRM Auto Alert ร่วมกับทีมเพื่อปรับปรุงกระบวนการทำงาน",
+      "en": "Worked with the team to design the CRM Auto Alert workflow as part of a productivity improvement project."
     },
     "tools": {
-      "th": [
-        "CRM process mapping",
-        "Auto-alert rule design",
-        "Cross-team workflow coordination"
-      ],
-      "en": [
-        "CRM process mapping",
-        "Auto-alert rule design",
-        "Cross-team workflow coordination"
-      ]
+      "th": ["CRM Auto Alert", "Team project", "Productivity improvement"],
+      "en": ["CRM Auto Alert", "Team project", "Productivity improvement"]
     },
     "actions": {
-      "th": [
-        "มีส่วนร่วมประสานงานขั้นตอนรับอีเมลและการบันทึกข้อมูลในงาน CRM",
-        "ประสานทีมที่เกี่ยวข้องในการใช้งาน CRM Auto-Alert workflow"
-      ],
-      "en": [
-        "Contributed to coordination of email intake and CRM logging processes",
-        "Coordinated with related teams on the CRM Auto-Alert workflow"
-      ]
+      "th": ["ช่วยออกแบบ workflow ของ CRM Auto Alert", "ประสานงานร่วมกับสมาชิกทีมเพื่อพัฒนาแนวทางปรับปรุงงาน"],
+      "en": ["Helped design the CRM Auto Alert workflow", "Worked with team members to develop the process improvement approach"]
     },
     "outcomes": {
-      "th": [
-        "ได้รับการยกย่องจากผลงานที่เกี่ยวข้องกับ CRM Auto-Alert"
-      ],
-      "en": [
-        "Recognized for work related to the CRM Auto-Alert project"
-      ]
+      "th": ["ได้รับ Certificate of Recognition สำหรับโครงการ Productivity Improvement Projects 2023"],
+      "en": ["Received a Certificate of Recognition for Productivity Improvement Projects 2023"]
     },
     "evidenceType": {
-      "th": "ใบประกาศเกียรติคุณ",
-      "en": "Certificate of recognition"
+      "th": "ใบประกาศเกียรติคุณของทีม",
+      "en": "Team Certificate of Recognition"
     },
-    "tags": ["CRM", "Automation", "Operations"],
+    "tags": ["CRM", "Team project", "Recognition"],
     "featured": true
   },
   {
-    "slug": "retention-and-iso-coordination",
+    "slug": "annual-audit-certification-renewal",
     "title": {
-      "th": "Client Retention & ISO Coordination",
-      "en": "Client Retention & ISO Coordination"
+      "th": "การประสานงานตรวจประจำปีและต่ออายุใบรับรอง",
+      "en": "Annual Audit & Certification Renewal Coordination"
     },
     "role": {
       "th": "Customer Relationship Management Officer",
       "en": "Customer Relationship Management Officer"
     },
     "context": {
-      "th": "ต้องดูแลลูกค้าองค์กรที่ต้องต่ออายุใบรับรองมาตรฐานภายใต้ timeline ที่เข้มงวด",
-      "en": "Enterprise customers required certification renewals under strict audit timelines."
+      "th": "การขอรับและต่ออายุใบรับรองมาตรฐานต้องติดตามสถานะ เอกสาร และกำหนดการระหว่างลูกค้า ทีมภายใน และ Auditor",
+      "en": "Certification issuance and renewal involve tracking status, documents, and schedules between customers, internal teams, and auditors."
     },
     "challenge": {
-      "th": "ต้องประสานลูกค้า ทีมภายใน และ Auditor หลายฝ่ายพร้อมกันให้ตรวจประเมินเสร็จตรงเวลา",
-      "en": "Coordinate customers, internal teams, and auditors concurrently to complete audits on schedule."
+      "th": "รักษาความต่อเนื่องของข้อมูลและติดตามสิ่งที่ต้องดำเนินการในแต่ละขั้นตอน",
+      "en": "Keep information moving and follow up on the next action at each stage."
     },
     "tools": {
-      "th": [
-        "CRM status tracking",
-        "Document follow-up checklists",
-        "Audit schedule coordination"
-      ],
-      "en": [
-        "CRM status tracking",
-        "Document follow-up checklists",
-        "Audit schedule coordination"
-      ]
+      "th": ["CRM status tracking", "Document follow-up", "Annual audit coordination"],
+      "en": ["CRM status tracking", "Document follow-up", "Annual audit coordination"]
     },
     "actions": {
-      "th": [
-        "จัดลำดับความสำคัญของงานและติดตามเอกสารค้างรายลูกค้า",
-        "สื่อสารความคืบหน้าเชิงรุกกับลูกค้าและทีมภายใน",
-        "วางแผนตารางร่วมกับ Auditor เพื่อหลีกเลี่ยงคอขวด"
-      ],
-      "en": [
-        "Prioritized tasks and tracked pending customer documentation",
-        "Maintained proactive communication with customers and internal teams",
-        "Planned audit schedules with auditors to avoid timeline bottlenecks"
-      ]
+      "th": ["ติดตามสถานะงาน เอกสาร และ timeline ผ่านระบบ CRM", "ประสานงานระหว่างลูกค้า ทีมภายใน และ Auditor", "ติดตามการตรวจประจำปีและการต่ออายุใบรับรอง"],
+      "en": ["Tracked task status, documents, and timelines using CRM", "Coordinated communication between customers, internal teams, and auditors", "Followed annual audit and certificate renewal activities"]
     },
     "outcomes": {
-      "th": [
-        "ดูแลการติดตามลูกค้าและประสานงานการตรวจประจำปีกับการต่ออายุใบรับรอง",
-        "ได้รับรางวัล Top CRM"
-      ],
-      "en": [
-        "Supported customer follow-up, annual audit coordination, and certificate renewals",
-        "Received Top CRM recognition"
-      ]
+      "th": ["สนับสนุนการติดตามลูกค้าและประสานงานตามขั้นตอนการตรวจประจำปีและการต่ออายุใบรับรอง"],
+      "en": ["Supported customer follow-up and coordination across annual audit and certificate renewal workflows"]
     },
     "evidenceType": {
-      "th": "การประสานงานลูกค้าและการรับรองมาตรฐาน",
-      "en": "Client and certification coordination"
+      "th": "ขอบเขตงานจากประสบการณ์ทำงาน",
+      "en": "Work experience scope"
     },
-    "tags": ["Customer Success", "ISO", "Retention"],
+    "tags": ["Customer coordination", "ISO", "Operations"],
     "featured": true
   }
 ]

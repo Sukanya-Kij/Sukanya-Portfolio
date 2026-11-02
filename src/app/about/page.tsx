@@ -112,10 +112,6 @@ export default function AboutPage() {
                   <p className="font-bold text-emerald-950 text-base">{language.name}</p>
                   <span className="px-3 py-1 bg-emerald-100 text-emerald-700 rounded-full text-xs font-semibold">{primary(language.level)}</span>
                 </div>
-                {/* Visual indicator of level */}
-                <div className="w-full bg-emerald-100/50 rounded-full h-2 mt-1">
-                  <div className={`bg-gradient-to-r from-emerald-400 to-[#c8a96f] h-2 rounded-full ${language.name === 'Thai' ? 'w-full' : 'w-4/5'}`}></div>
-                </div>
               </div>
             ))}
           </div>

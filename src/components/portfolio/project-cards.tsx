@@ -4,12 +4,12 @@ import type { ProjectItem } from "@/lib/types";
 
 const projectImages: Record<string, { src: string; alt: string }> = {
   "crm-auto-alert": {
-    src: "/images/certificates/sgs-certificate-crm-auto-alert-2023.jpg",
+    src: "/images/achievements/sgs-crm-auto-alert-recognition-2023.jpg",
     alt: "CRM Auto Alert certificate of recognition",
   },
-  "retention-and-iso-coordination": {
-    src: "/images/achievements/sgs-top-crm-executive-2025.jpg",
-    alt: "Top CRM Executive recognition board for Sukanya",
+  "annual-audit-certification-renewal": {
+    src: "/images/people/formal/fern-boardroom-professional.jpg",
+    alt: "Sukanya Kijjapalo at work supporting customer and certification coordination",
   },
 };
 

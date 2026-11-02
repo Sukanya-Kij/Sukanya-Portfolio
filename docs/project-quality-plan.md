@@ -61,10 +61,8 @@ Primary goals:
    - `San E.68 Consulting Engineers Co., Ltd.`
    - `SGS Thailand Ltd.`
    - periods and role names
-3. `TC-DATA-03` KPI claims exactly match approved values:
-   - renewal retention over `90%`
-   - CRM Auto-Alert improvement over `30%`
-4. `TC-DATA-04` Awards/recognition labels are not overstated and match source evidence.
+3. `TC-DATA-03` Publish a metric only when its definition, period, attribution, and supporting evidence are confirmed.
+4. `TC-DATA-04` Match awards and recognition labels to source evidence and distinguish team recognition from individual awards.
 5. `TC-DATA-05` Education and language descriptions match source and agreed wording.
 6. `TC-DATA-06` Privacy policy compliance:
    - public pages show email only
