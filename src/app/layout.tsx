@@ -1,33 +1,37 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Fira_Code, Manrope, Noto_Sans_Thai } from "next/font/google";
+import localFont from "next/font/local";
 import { MotionOrchestrator } from "@/components/portfolio/motion-orchestrator";
 import { SiteFooter } from "@/components/portfolio/site-footer";
 import { SiteHeader } from "@/components/portfolio/site-header";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
-const bodyLatin = Manrope({
+const bodyLatin = localFont({
+  src: "./fonts/manrope-latin.woff2",
   variable: "--font-body-latin",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: "400 800",
+  display: "swap",
 });
 
-const bodyThai = Noto_Sans_Thai({
+const bodyThai = localFont({
+  src: "./fonts/noto-sans-thai.woff2",
   variable: "--font-body-thai",
-  subsets: ["thai"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "300 700",
+  display: "swap",
 });
 
-const headingFont = Cormorant_Garamond({
+const headingFont = localFont({
+  src: "./fonts/cormorant-garamond-latin.woff2",
   variable: "--font-heading",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "500 700",
+  display: "swap",
 });
 
-const firaCode = Fira_Code({
+const firaCode = localFont({
+  src: "./fonts/fira-code-latin.woff2",
   variable: "--font-fira-code",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: "400 500",
+  display: "swap",
 });
 
 const siteUrl = getSiteUrl();
