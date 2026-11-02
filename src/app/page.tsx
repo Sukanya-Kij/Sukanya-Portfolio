@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { profile } from "@/lib/content";
 import { primary, ui } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
-import { Briefcase, Handshake, TrendingUp } from "lucide-react";
+import { Briefcase, Handshake, Award } from "lucide-react";
 
 export const metadata: Metadata = buildPageMetadata(
   "Home",
@@ -61,8 +61,8 @@ export default function HomePage() {
           </div>
 
           <div className="kpi-chip float-soft absolute left-6 bottom-12 rounded-2xl px-5 py-3 text-sm font-bold text-emerald-950 backdrop-blur-md shadow-2xl" style={{ animationDelay: '2s' }}>
-            <span className="block text-2xl mb-1 text-emerald-700">90%+</span>
-            <span className="text-xs uppercase tracking-wider text-emerald-600/80">Retention KPI</span>
+            <span className="block text-2xl mb-1 text-emerald-700">Top CRM</span>
+            <span className="text-xs uppercase tracking-wider text-emerald-600/80">SGS Recognition</span>
           </div>
         </div>
       </section>
@@ -71,8 +71,8 @@ export default function HomePage() {
       <section className="grid gap-6 sm:grid-cols-3">
         {[
           { title: "Experience", desc: ui.home.yearsExp.en, icon: Briefcase, metric: "4+" },
-          { title: "Retention KPI", desc: ui.home.metricRenewal.en, icon: Handshake, metric: "90%" },
-          { title: "Process Improvement", desc: ui.home.metricAutomation.en, icon: TrendingUp, metric: "30%" }
+          { title: "Client Service", desc: "Annual audit and certification renewal coordination", icon: Handshake, metric: "ISO" },
+          { title: "Recognition", desc: "Top CRM and CRM Auto-Alert project recognition", icon: Award, metric: "CRM" }
         ].map((item, i) => {
           const Icon = item.icon;
           return (

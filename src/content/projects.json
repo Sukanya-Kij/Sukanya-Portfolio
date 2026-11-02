@@ -6,8 +6,8 @@
       "en": "CRM Auto-Alert Workflow"
     },
     "role": {
-      "th": "Project Lead และ Process Coordinator",
-      "en": "Project Lead and Process Coordinator"
+      "th": "ผู้ร่วมประสานงานกระบวนการ",
+      "en": "Process Coordinator"
     },
     "context": {
       "th": "ในงาน CRM มีการรับอีเมลลูกค้าจำนวนมากและเกิดงานบันทึกข้อมูลซ้ำซ้อน",
@@ -31,31 +31,25 @@
     },
     "actions": {
       "th": [
-        "วิเคราะห์จุดคอขวดของขั้นตอนรับอีเมลและการบันทึกข้อมูล",
-        "ออกแบบ logic การแจ้งเตือนอัตโนมัติและลำดับการติดตามงาน",
-        "ประสานทีมที่เกี่ยวข้องเพื่อทดลองใช้งานและปรับ flow"
+        "มีส่วนร่วมประสานงานขั้นตอนรับอีเมลและการบันทึกข้อมูลในงาน CRM",
+        "ประสานทีมที่เกี่ยวข้องในการใช้งาน CRM Auto-Alert workflow"
       ],
       "en": [
-        "Mapped bottlenecks in email intake and logging processes",
-        "Designed automated alert logic and follow-up sequencing",
-        "Coordinated pilots with related teams and refined the workflow"
+        "Contributed to coordination of email intake and CRM logging processes",
+        "Coordinated with related teams on the CRM Auto-Alert workflow"
       ]
     },
     "outcomes": {
       "th": [
-        "ลดงานบันทึกข้อมูลซ้ำมากกว่า 30%",
-        "เพิ่มความเร็วในการตอบสนองลูกค้า",
-        "ได้รับ Team Innovation Award"
+        "ได้รับการยกย่องจากผลงานที่เกี่ยวข้องกับ CRM Auto-Alert"
       ],
       "en": [
-        "Reduced repetitive data entry workload by over 30%",
-        "Improved customer response speed",
-        "Recognized with a Team Innovation Award"
+        "Recognized for work related to the CRM Auto-Alert project"
       ]
     },
     "evidenceType": {
-      "th": "Process metrics และรางวัลทีม",
-      "en": "Process metrics and team award"
+      "th": "ใบประกาศเกียรติคุณ",
+      "en": "Certificate of recognition"
     },
     "tags": ["CRM", "Automation", "Operations"],
     "featured": true
@@ -104,19 +98,17 @@
     },
     "outcomes": {
       "th": [
-        "รักษาอัตราการต่ออายุใบรับรองมากกว่า 90%",
-        "บรรลุเป้าหมายรายเดือนทั้งด้านรายได้และการรักษาลูกค้า",
-        "ได้รับ Top Sale Award ต่อเนื่อง 2 ปี"
+        "ดูแลการติดตามลูกค้าและประสานงานการตรวจประจำปีกับการต่ออายุใบรับรอง",
+        "ได้รับรางวัล Top CRM"
       ],
       "en": [
-        "Sustained certificate renewal retention above 90%",
-        "Consistently met monthly revenue and retention goals",
-        "Received Top Sale Award for two consecutive years"
+        "Supported customer follow-up, annual audit coordination, and certificate renewals",
+        "Received Top CRM recognition"
       ]
     },
     "evidenceType": {
-      "th": "Retention KPI และรางวัลรายปี",
-      "en": "Retention KPI and annual recognition"
+      "th": "การประสานงานลูกค้าและการรับรองมาตรฐาน",
+      "en": "Client and certification coordination"
     },
     "tags": ["Customer Success", "ISO", "Retention"],
     "featured": true

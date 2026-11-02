@@ -22,14 +22,12 @@
     },
     "achievements": {
       "th": [
-        "รักษาอัตราการต่ออายุใบรับรองมากกว่า 90%",
-        "ออกแบบและนำทีมพัฒนา CRM Auto-Alert ลดงานบันทึกซ้ำมากกว่า 30%",
-        "ได้รับ Top Sale Award ต่อเนื่อง 2 ปี และ Team Innovation Award"
+        "ติดตามลูกค้า วางแผนตรวจประจำปี และประสานงานการต่ออายุใบรับรอง",
+        "ได้รับรางวัล Top CRM และการยกย่องที่เกี่ยวข้องกับโครงการ CRM Auto-Alert"
       ],
       "en": [
-        "Maintained certificate renewal retention above 90%",
-        "Led CRM Auto-Alert implementation that reduced repetitive data entry by over 30%",
-        "Received Top Sale Award for 2 consecutive years and Team Innovation Award"
+        "Followed up with clients and coordinated annual audits and certificate renewals",
+        "Received Top CRM recognition and recognition related to the CRM Auto-Alert project"
       ]
     }
   },

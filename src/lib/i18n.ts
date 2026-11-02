@@ -28,12 +28,12 @@ export const ui = {
       th: "ประสบการณ์มากกว่า 4 ปีในงานประสานงานและ CRM operations",
     },
     metricRenewal: {
-      en: "Over 90% certificate renewal retention",
-      th: "รักษาอัตราต่ออายุใบรับรองมากกว่า 90%",
+      en: "Annual audit and certification renewal coordination",
+      th: "ประสานงานการตรวจประจำปีและการต่ออายุใบรับรอง",
     },
     metricAutomation: {
-      en: "CRM Auto-Alert reduced repetitive work by over 30%",
-      th: "ระบบ CRM Auto-Alert ลดงานซ้ำได้มากกว่า 30%",
+      en: "Recognized for work related to the CRM Auto-Alert project",
+      th: "ได้รับการยกย่องจากผลงานที่เกี่ยวข้องกับโครงการ CRM Auto-Alert",
     },
   },
   portfolio: {
